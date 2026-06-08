@@ -21,7 +21,7 @@ By offering a virtual token dispatch system, real-time queue tracking, and peak-
 **Frontend (Client)**
 * **Core:** React, Vite (for lightning-fast bundling)
 * **Styling:** Custom Vanilla CSS (Glassmorphism, CSS Variables, Flexbox/Grid)
-* **Animations:** Lottie-React, Framer Motion (page transitions), Vanta.js + Three.js (dynamic backgrounds)
+* **Animations:** Lottie-React, Vanta.js + Three.js (dynamic backgrounds)
 * **Routing & API:** React Router DOM, Axios
 
 **Backend (Server)**
